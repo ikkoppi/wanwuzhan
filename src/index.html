@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- PAGE_HEAD -->
+  <!-- SITE_BASE -->
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="resources.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-row">
+      <a href="./index.html" class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>万物站<small>WANWUZHAN</small></span></a>
+      <nav aria-label="主导航"><a href="./index.html" id="home-link" aria-current="page">首页</a><a href="#catalog" id="catalog-link">资源目录</a></nav>
+      <span class="preview"><i></i> 本地预览</span>
+    </div>
+  </header>
+
+  <main class="shell" id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <h1 id="hero-title">找你需要的<span>资源。</span></h1>
+        <p>影视、软件、游戏、学习资料，一站查找。</p>
+        <form id="search" role="search">
+          <label class="sr-only" for="keyword">搜索资源</label>
+          <span class="search-icon" aria-hidden="true"></span>
+          <input id="keyword" type="search" placeholder="输入资源名称或关键词" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="catalog" aria-labelledby="categories-heading">
+      <div class="section-heading"><h2 id="categories-heading">资源分类</h2></div>
+      <div class="categories" id="categories" aria-label="按分类筛选"></div>
+      <div class="section-heading results-heading" id="recent">
+        <h2>最近收录</h2><a class="text-button" href="#catalog">查看全部资源 →</a>
+      </div>
+      <div class="grid" id="results"><!-- STATIC_CARDS --></div>
+      <!-- HOME_PAGINATION -->
+    </section>
+  </main>
+
+  <main class="shell archive-page" id="archive" hidden>
+    <div class="archive-heading"><h1 id="archive-title" tabindex="-1">资源目录</h1><p>按分类和收录时间查找已入库的资源。</p></div>
+    <form id="archive-filters" class="archive-filters" role="search">
+      <label class="archive-search">关键词<span><input id="archive-query" type="search" placeholder="搜索标题或关键词"><button type="submit">搜索</button></span></label>
+      <label>分类<select id="archive-category"></select></label>
+      <label>年份<select id="archive-year"></select></label>
+      <label>月份<select id="archive-month"></select></label>
+      <label>收录时间<select id="archive-sort"><option value="new">最新优先</option><option value="old">最早优先</option></select></label>
+    </form>
+    <section class="records" id="records" aria-labelledby="records-title">
+      <div class="records-heading"><h2 id="records-title" tabindex="-1">总记录表</h2><div class="result-actions"><span id="active-tag" hidden></span><span id="result-count" role="status"></span><a class="text-button" id="reset" href="#catalog" hidden>清除筛选</a></div></div>
+      <div class="table-wrap" id="table-wrap">
+        <table aria-labelledby="records-title"><thead><tr><th scope="col">资源名称</th><th scope="col">分类</th><th scope="col">网盘</th><th scope="col">收录时间</th></tr></thead><tbody id="archive-rows"></tbody></table>
+      </div>
+      <div class="empty" id="empty" hidden><strong>没有找到相关资源</strong><p>试试其他关键词或清除筛选。</p></div>
+      <div class="pagination" id="pagination" hidden>
+        <span id="page-summary"></span><nav aria-label="目录分页" id="page-links"></nav>
+        <form id="page-jump"><label>跳至 <input type="number" min="1" step="1" required id="page-number" aria-label="目标页码"> 页</label><button type="submit">跳转</button></form>
+      </div>
+    </section>
+  </main>
+
+  <main class="shell detail-page" id="detail" hidden></main>
+
+  <footer class="site-footer"><div class="shell footer-row"><strong>万物站</strong><span>本地预览 · 资源库选录</span></div></footer>
+
+  <template id="card-template">
+    <article class="card"><a class="card-link">
+      <div class="cover-wrap"><img alt="" class="cover" width="768" height="512"><span class="tag"></span></div>
+      <div class="card-content"><h3></h3><p></p><div class="card-meta"><time></time><span aria-hidden="true">↗</span></div></div>
+    </a></article>
+  </template>
+
+  <template id="detail-template">
+    <a class="back-link" href="#catalog">← 返回资源目录</a>
+    <article class="detail-card">
+      <img alt="" class="detail-cover" width="768" height="512">
+      <div class="detail-content"><span class="detail-category"></span><h1 tabindex="-1"></h1><time></time><p class="description"></p><h2>获取资源</h2><div class="resource-links"></div></div>
+    </article>
+  </template>
+</body>
+</html>

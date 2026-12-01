@@ -1,0 +1,5 @@
+.playwright-cli/
+runtime/
+__pycache__/
+/src/resources.js
+/src/assets/library/
