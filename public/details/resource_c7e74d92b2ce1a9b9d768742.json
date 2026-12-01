@@ -1,0 +1,1 @@
+{"description":"AIDA64 for Android 是一款安卓硬件检测工具，可读取设备型号、系统版本、CPU、GPU、屏幕、内存存储、网络、电池、传感器及已安装应用和系统目录等信息，并提供核心时钟、GPU 时钟和电池温度监控。","specs":["屏幕尺寸，像素密度和相机信息","Android OS和Dalvik属性","PCI，USB，CUDA，OpenCL设备列表","Android Wear模块：适用于智能手表的本机应用","完全本地化为27种语言"]}

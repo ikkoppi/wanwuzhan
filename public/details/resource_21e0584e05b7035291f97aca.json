@@ -1,0 +1,1 @@
+{"description":"课程从Stable Diffusion整合包安装和基础参数讲起，覆盖文生图、图生图、模型与插件、ControlNet控图。内容延伸至换脸、电商制图等案例及ComfyUI节点工作流，适合零基础学习者与希望提升创作效率的从业者。","specs":["中文视频课程，来源目录中第01至34节文件后缀均为.mp4。","目录编号至35，但第35节标题及后续内容被截断，无法确认完整课时数。","文件名标记包括x264与batch；第35节仅显示batc片段，来源未说明这些标记的具体含义。","课程涵盖安装配置、文生图与图生图、Checkpoint、Lora、VAE、Embedding、Hypernetwork、ControlNet、Instant-ID、IPAdapter、ComfyUI及电商与人像案例。"]}

@@ -1,0 +1,1 @@
+{"description":"演示使用Claude Opus 5.5、Codex和本地开源模型协作完成情感短剧《停了的表》，涵盖剧本、首帧生成、视频制作与剪辑，并介绍追光本地引擎安装。","specs":["视频规格：21:9，480P","本地模型：FLUX.2、Z-Image、MOSS-Image、LTX-2.5","平台要求：Windows，NVIDIA显卡","测试配置：8GB显存、64GB内存；建议D盘预留100GB以上空间","资源大小：94.0 MB"]}

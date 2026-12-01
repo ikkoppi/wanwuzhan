@@ -1,0 +1,1 @@
+{"description":"Hydra Download Manager（HDM）是一款开源下载管理工具，提供命令行、桌面GUI和浏览器扩展三种使用方式；支持自适应并发、镜像组合、队列调度、断点续传与校验和验证，适合大文件下载和自动化脚本。","specs":["支持系统：Windows、macOS、Linux。","项目同时提供x86_64与部分ARM64构建版本。","桌面端支持Chrome、Edge、Firefox和Safari浏览器接管下载。","支持中文设置。"]}

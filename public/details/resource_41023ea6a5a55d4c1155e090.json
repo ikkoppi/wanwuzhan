@@ -1,0 +1,1 @@
+{"description":"用于管理和分析 B站历史记录，支持批量管理。包含 BiliBili-History-Frontend 前端与 BilibiliHistoryAnalyzer 分析程序。","specs":["BiliBili-History-Frontend 前端程序","BilibiliHistoryAnalyzer 分析程序"]}

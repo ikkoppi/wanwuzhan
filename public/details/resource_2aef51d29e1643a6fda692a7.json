@@ -1,0 +1,1 @@
+{"description":"微博猪手是作用于微博的 Xposed/LSPosed 模块，支持未 root 和已 root 用户。内置版通过 LSPatch 集成模块，可去除开屏、信息流等广告，并支持无水印保存图片和视频、自定义页面管理、屏蔽版块内容。","specs":["Xposed/LSPosed 模块","支持未 root 和已 root 用户","LSPatch 内置，无需 root"]}
