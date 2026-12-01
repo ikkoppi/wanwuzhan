@@ -1,0 +1,1 @@
+{"description":"OpenUtau 是免费开源的歌声合成平台，支持 Windows、macOS 和 Linux。它集成 UTAU 音色库与重采样器，提供 MIDI 编辑、歌词适配、音色调整及颤音曲线调节等功能。","specs":["支持 Windows、macOS 和 Linux","集成 UTAU 音色库与重采样器","内置 WORLDLINE-R 重采样器","支持 MIDI 编辑、歌词适配与音色调整","支持鼠标滚轮与键盘快捷键协同操作","支持乐谱输入、颤音曲线调节与实时语音编辑"]}
